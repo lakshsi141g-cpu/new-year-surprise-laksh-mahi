@@ -14,7 +14,7 @@ The image elements use `object-fit: contain` so the full original image remains 
 
 ## Publish on GitHub Pages
 
-GitHub Actions deploys the repository root to Pages whenever you push to `main`. Enable **Settings → Pages → Build and deployment → Source: GitHub Actions** once for the repository. After the first successful deployment, the site is available at:
+In **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save. GitHub will publish the site and update it whenever you push to `main`. The site URL is:
 
 `https://lakshsi141g-cpu.github.io/new-year-surprise-laksh-mahi/`
 
